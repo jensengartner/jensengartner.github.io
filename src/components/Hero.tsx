@@ -1,4 +1,4 @@
-import React from 'react'
+
 import { motion } from 'framer-motion'
 import { Github, Linkedin, ArrowDown, Mail } from 'lucide-react'
 export function Hero() {

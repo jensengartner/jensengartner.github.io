@@ -1,6 +1,6 @@
 // Want to give each project its own page eventually
 
-import React from 'react'
+
 import { motion } from 'framer-motion'
 import { Github, ExternalLink, ArrowUpRight } from 'lucide-react'
 const projects = [
