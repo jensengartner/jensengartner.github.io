@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@400;700;800&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #0f1117;
+  --bg-card: #161b27;
+  --bg-card-hover: #1c2333;
+  --accent-pink: #ff2d78;
+  --text-primary: #f0f4ff;
+  --text-secondary: #8892a4;
+}
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-dark);
+}
+body {
+  font-family: "Inter", sans-serif;
+  color: var(--text-primary);
+  background-color: var(--bg-dark);
+  overflow-x: hidden;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Syne", sans-serif;
+}
+::selection {
+  background-color: rgba(255, 45, 120, 0.3);
+  color: #fff;
+}
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-pink);
+}
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(to right, #fff, #8892a4);
+}
